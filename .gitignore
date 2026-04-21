@@ -1,0 +1,18 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments (agar aapne venv banaya hai)
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
