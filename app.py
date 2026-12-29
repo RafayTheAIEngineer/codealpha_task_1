@@ -337,7 +337,7 @@ predict_url = f"{base_url}/predict"
 # --------------------------------------------------------------------------
 # Header
 # --------------------------------------------------------------------------
-st.markdown('<div class="app-title">Credit Risk Scoring</div>', unsafe_allow_html=True)
+st.markdown('<div class="app-title">Credit Card Scoring</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="app-subtitle">Enter an applicant\'s financial profile to estimate their loan default risk.</div>',
     unsafe_allow_html=True,
