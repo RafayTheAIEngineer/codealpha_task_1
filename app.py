@@ -317,7 +317,7 @@ with st.sidebar:
 
     if st.button("Test connection"):
         try:
-            health_resp = requests.get(f"{base_url}/health", timeout=5)
+            health_resp = requests.get(f"{base_url}/health", timeout=90)
             health = health_resp.json()
             if health_resp.status_code == 200 and health.get("model_loaded"):
                 st.success("Backend is up and the model is loaded.")
