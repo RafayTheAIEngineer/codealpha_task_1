@@ -1,4 +1,6 @@
-streamlit
+fastapi
+uvicorn
+pydantic
 numpy
 pandas
 scikit-learn
