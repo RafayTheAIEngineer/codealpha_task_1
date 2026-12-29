@@ -6,7 +6,7 @@ import pandas as pd
 # Page configuration
 # --------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Lendwise — Credit Risk Scoring",
+    page_title="Lendwise — Credit Card Scoring",
     page_icon="💳",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -581,8 +581,11 @@ with tab_about:
 st.markdown(
     """
     <div class="app-footer">
-        <span class="footer-brand">Lendwise</span>
-        <span>Educational project — not financial or lending advice</span>
+        <span class="footer-brand">Credit Card Scoring Model</span>
+        <span>
+            Built by <a href="https://github.com/RafayTheAIEngineer/codealpha_task_1" target="_blank" style="color: inherit; text-decoration: underline;">Abdul Rafay</a>
+            · CodeAlpha Internship Project by Abdul Rafay — Educational demo only, not financial or lending advice
+        </span>
     </div>
     """,
     unsafe_allow_html=True,
